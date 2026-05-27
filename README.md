@@ -1,11 +1,11 @@
-# pi-exit-alias
+# pi-exit-command
 
 Adds `/exit` as an alias for `/quit` in [pi](https://pi.dev).
 
 ## Install
 
 ```bash
-pi install npm:pi-exit-alias
+pi install npm:pi-exit-command
 ```
 
 ## Usage

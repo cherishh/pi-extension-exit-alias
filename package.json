@@ -1,10 +1,14 @@
 {
-  "name": "pi-exit-alias",
+  "name": "pi-exit-command",
   "version": "1.0.0",
   "description": "Adds /exit as an alias for /quit in pi.",
   "keywords": [
     "pi-package",
-    "pi-extension"
+    "pi-extension",
+    "pi",
+    "exit",
+    "quit",
+    "slash-command"
   ],
   "license": "MIT",
   "author": "",
