@@ -1,7 +1,8 @@
 {
   "name": "pi-exit-command",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds /exit as an alias for /quit in pi.",
+  "homepage": "https://www.npmjs.com/package/pi-exit-command",
   "keywords": [
     "pi-package",
     "pi-extension",
